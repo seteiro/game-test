@@ -6,6 +6,8 @@
 
 ![松林快车与湖边游乐园](frames/01-park.png)
 
+- **60 FPS 实机原声演示视频**：[cedar_bay_rct_arm64_60fps.mp4](demo/cedar_bay_rct_arm64_60fps.mp4)（`1920×1200 @ 60fps`，含 ARM64 汇编实时合成原声）
+
 ## 编译与启动（Apple Silicon Mac）
 
 只需安装 Xcode Command Line Tools。全部源码手写为 ARM64 汇编（22 个 `.s` 文件共 6,047 行，0 行 C/C++/ObjC/Swift/Rust 代码），构建只使用系统的 `/usr/bin/as` 和 `/usr/bin/ld`，运行时无需任何第三方库或外部图片/音频素材，编译后可执行文件仅 **`146 KB`（149,400 字节）**。

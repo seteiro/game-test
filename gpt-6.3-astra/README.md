@@ -2,7 +2,7 @@
 
 | 编号 | 项目 | 技术栈 | 说明 |
 | :--- | :--- | :--- | :--- |
-| 01 | [01-asm-rollercoaster-tycoon](./01-asm-rollercoaster-tycoon/) | 100% 纯 macOS ARM64 汇编（22 个 `.s` / 6,047 行） | 致敬 1999 Chris Sawyer《过山车大亨》的 2.5D 等距像素游乐园，零 C 代码、零第三方库、零外部素材，编译后仅 `146 KB` |
+| 01 | [01-asm-rollercoaster-tycoon](./01-asm-rollercoaster-tycoon/) | 100% 纯 macOS ARM64 汇编（22 个 `.s` / 6,047 行） | 致敬 1999 Chris Sawyer《过山车大亨》的 2.5D 等距像素游乐园，零 C 代码、零第三方库、零外部素材，编译后仅 `146 KB`（[60fps 实机视频](./01-asm-rollercoaster-tycoon/demo/cedar_bay_rct_arm64_60fps.mp4)） |
 
 ## 实机预览 · 01 Cedar Bay
 
