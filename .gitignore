@@ -1,0 +1,4 @@
+.DS_Store
+*.o
+rct_asm
+frames/*.bmp
