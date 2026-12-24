@@ -9,3 +9,7 @@
 | 模型 | 收录项目 | 说明 |
 | :--- | :--- | :--- |
 | [gpt-6.3-astra](./gpt-6.3-astra/) | [01-asm-rollercoaster-tycoon](./gpt-6.3-astra/01-asm-rollercoaster-tycoon/) | 100% 纯 macOS ARM64 汇编《Cedar Bay · 迷你过山车大亨》（22 个 `.s` 文件、6,047 行、0 行 C 代码、零第三方库） |
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)
