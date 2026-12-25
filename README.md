@@ -8,7 +8,8 @@
 
 | 模型 | 收录项目 | 说明 |
 | :--- | :--- | :--- |
-| [gpt-6.3-astra](./gpt-6.3-astra/) | [01-asm-rollercoaster-tycoon](./gpt-6.3-astra/01-asm-rollercoaster-tycoon/) | 100% 纯 macOS ARM64 汇编《Cedar Bay · 迷你过山车大亨》（22 个 `.s` 文件、6,047 行、0 行 C 代码、零第三方库） |
+| [gpt-6.3-astra](./gpt-6.3-astra/) | [01-asm-rollercoaster-tycoon](./gpt-6.3-astra/01-asm-rollercoaster-tycoon/) | 100% 纯 macOS ARM64 汇编《Cedar Bay · 迷你过山车大亨》（22 个 `.s` 文件、6,047 行、0 行 C 代码、编译后 `146 KB`） |
+| [gpt-6.3-astra](./gpt-6.3-astra/) | [02-asm-whalelight-park](./gpt-6.3-astra/02-asm-whalelight-park/) | 附录续作 · AI 自主构思并纯 ARM64 汇编建模的梦想游乐园《鲸落星港 · WHALELIGHT》（18 个 `.s` 文件、5,066 行、纯代码段 `__text` 仅 `40.1 KB`，含 46 秒原创音乐 MDCT 频谱表后总计 `1.80 MB`） |
 
 ## License
 
