@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#d8bc93">
+  <title>剥烤土豆 · Peel the Potato</title>
+  <meta name="description" content="一颗热腾腾的烤土豆，一张牛皮纸，慢慢剥开再撒上喜欢的配料。A cozy little potato-peeling toy.">
+  <meta name="author" content="Step 5">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Peel the Potato">
+  <meta property="og:title" content="剥烤土豆 · Peel the Potato">
+  <meta property="og:description" content="抓住裂开的土豆皮，慢慢往下剥。Grab the split skin and peel slowly.">
+  <meta property="og:image" content="./assets/og-share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A golden roasted potato split open on warm kraft paper">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="剥烤土豆 · Peel the Potato">
+  <meta name="twitter:description" content="一颗热腾腾的烤土豆，一张牛皮纸，慢慢剥开再撒上喜欢的配料。">
+  <meta name="twitter:image" content="./assets/og-share.jpg">
+  <meta name="twitter:image:alt" content="A golden roasted potato split open on warm kraft paper">
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icon-180.png">
+  <link rel="stylesheet" href="./src/styles.css">
+  <style>
+    #best { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; pointer-events: none; }
+    #best > span { color: #6a4b32; font-size: 11px; font-weight: 850; letter-spacing: 0.02em; }
+    #lang { margin-top: 8px; }
+    #tools svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    #shut svg, #bshut svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    #mute .off { display: none; }
+    #mute.muted .on { display: none; }
+    #mute.muted .off { display: inline; }
+  </style>
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <canvas id="c" tabindex="0" role="img" aria-label="Peel the Potato"></canvas>
+
+  <header>
+    <h1 id="ttl" data-t="title" data-i18n="title"></h1>
+    <div id="best">
+      <span data-t="peeled" data-i18n="peeled"></span><b id="pct">0%</b>
+      <div id="lang" role="group" aria-label="Language">
+        <button type="button" data-l="zh" aria-label="简体中文" aria-pressed="true">中</button>
+        <button type="button" data-l="en" aria-label="English" aria-pressed="false">EN</button>
+        <button type="button" data-l="ja" aria-label="日本語" aria-pressed="false">日</button>
+        <button type="button" data-l="ko" aria-label="한국어" aria-pressed="false">한</button>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    <p id="hint" aria-live="polite" data-t="hintStart" data-i18n="hintStart"></p>
+
+    <div id="kinds" class="kd" role="group" aria-label="选土豆">
+      <button id="s0" type="button" aria-pressed="true"><canvas width="90" height="90" aria-hidden="true"></canvas><span data-t="s0" data-i18n="s0"></span></button>
+      <button id="s1" type="button" aria-pressed="false"><canvas width="90" height="90" aria-hidden="true"></canvas><span data-t="s1" data-i18n="s1"></span></button>
+      <button id="s2" type="button" aria-pressed="false"><canvas width="90" height="90" aria-hidden="true"></canvas><span data-t="s2" data-i18n="s2"></span></button>
+      <button id="s3" type="button" aria-pressed="false"><canvas width="90" height="90" aria-hidden="true"></canvas><span data-t="s3" data-i18n="s3"></span></button>
+      <button id="quick" class="q" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="quick" data-i18n="quick"></span></button>
+    </div>
+
+    <div id="tops" class="kd" role="group" aria-label="配料" hidden>
+      <button id="t0" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t0" data-i18n="t0"></span></button>
+      <button id="t1" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t1" data-i18n="t1"></span></button>
+      <button id="t2" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t2" data-i18n="t2"></span></button>
+      <button id="t3" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t3" data-i18n="t3"></span></button>
+      <button id="t4" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t4" data-i18n="t4"></span></button>
+      <button id="t5" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t5" data-i18n="t5"></span></button>
+      <button id="t6" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t6" data-i18n="t6"></span></button>
+      <button id="t7" type="button"><canvas width="99" height="99" aria-hidden="true"></canvas><span data-t="t7" data-i18n="t7"></span></button>
+    </div>
+
+    <div id="tools" role="toolbar" aria-label="Tools">
+      <button id="new" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 12a7.5 7.5 0 1 1-2.3-5.4M19.5 3.5v4h-4"></path></svg>
+        <span data-t="fresh" data-i18n="fresh"></span>
+      </button>
+      <button id="all" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 5h6v6h-6zM13.5 5h6v6h-6zM4.5 14h6v5h-6zM13.5 14h6v5h-6z"></path></svg>
+        <span data-t="all" data-i18n="all"></span><span id="cnt" hidden>0</span>
+      </button>
+      <button id="brag" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V4M8 7.5L12 3.5l4 4M5 12v7.5h14V12"></path></svg>
+        <span data-t="brag" data-i18n="brag"></span>
+      </button>
+      <button id="zout" class="i" type="button" aria-label="Zoom out" title="Zoom out">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 12h13"></path></svg>
+      </button>
+      <button id="zin" class="i" type="button" aria-label="Zoom in" title="Zoom in">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.5 12h13M12 5.5v13"></path></svg>
+      </button>
+      <button id="mute" class="i" type="button" aria-label="Mute" title="Mute">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"></path>
+          <path class="on" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.7a7.5 7.5 0 0 1 0 10.6"></path>
+          <path class="off" d="M16 9.7l4.6 4.6M20.6 9.7L16 14.3"></path>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <dialog id="shelf" aria-labelledby="sh">
+    <div class="hd dialog-head shelf-head">
+      <h2 id="sh" data-t="all" data-i18n="all"></h2>
+      <button id="clearShelf" class="shelf-clear" type="button" data-t="clearShelf" data-i18n="clearShelf" data-shelf-clear></button>
+      <button id="shut" class="dialog-close" type="button" aria-label="Close" title="Close" data-close-dialog>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div id="grid" class="shelf-grid"></div>
+  </dialog>
+
+  <dialog id="card" aria-labelledby="ch">
+    <div class="hd dialog-head card-head">
+      <h2 id="ch" data-t="brag" data-i18n="brag"></h2>
+      <button id="bshut" class="dialog-close" type="button" aria-label="Close" title="Close" data-close-dialog>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <img id="pic" class="preview" alt="">
+    <div class="ft card-actions">
+      <button id="bshare" type="button" data-t="share" data-i18n="share"></button>
+      <button id="bsave" type="button" data-t="save" data-i18n="save"></button>
+      <span id="bmsg" class="card-msg" role="status"></span>
+    </div>
+  </dialog>
+
+  <noscript>请启用 JavaScript 来剥土豆。Please enable JavaScript to peel the potato.</noscript>
+</body>
+</html>
