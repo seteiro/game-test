@@ -1,6 +1,6 @@
 # 剥烤土豆 · Peel the Potato
 
-> **在线试玩 / Live Demo**：<https://seteiro.github.io/game-test/step-5/01-peel-the-potato/site/>  
+> **在线试玩 / Live Demo**：<https://swift-cedar-0a1c.page.stepcloud.ai>（StepPage） · <https://seteiro.github.io/game-test/step-5/01-peel-the-potato/site/>（GitHub Pages）  
 > **模型档位**：`Step 5`（**MAX 最高推理档位**，纯手工级原生 WebGL2 / GLSL ES 3.00 / WebAudio 零依赖实现）  
 > **致敬原作 / Inspired by**：韩国独立创作者 **OkJimin ([@okjimin](https://okjimin.pages.dev/))** 的触感网页小玩具 [**군고구마 까기 · Peel the Goguma**](https://peel-the-goguma.pages.dev/)（[更多作品](https://okjimin.pages.dev/)）
 
